@@ -1,0 +1,7 @@
+{
+  "status": "preparing",
+  "version": null,
+  "download_url": null,
+  "file_size": null,
+  "notes": "The latest ISO build is running. The download link will be enabled after a successful build and verified object-storage upload."
+}
